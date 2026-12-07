@@ -10,26 +10,328 @@
 .login{min-height:100vh;display:grid;place-items:center;padding:24px}.login-card{width:min(440px,100%);background:rgba(255,255,255,.94);border:1px solid #fff;border-radius:28px;box-shadow:var(--shadow);padding:38px;position:relative;overflow:hidden}.login-card:before{content:"";position:absolute;inset:0 0 auto;height:9px;background:linear-gradient(90deg,var(--red),var(--gold),var(--green))}.brand{display:flex;align-items:center;gap:14px}.logo{width:54px;height:54px;border-radius:17px;background:var(--red);display:grid;place-items:center;font-size:28px;box-shadow:0 8px 18px #a61b2b42}.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--red);font-weight:800}.brand h1{font-family:Georgia,serif;font-size:27px;margin:3px 0}.login-card p{color:var(--muted);line-height:1.55}.field{margin:18px 0}.field label{display:block;font-size:13px;font-weight:800;margin-bottom:8px}.field input,.money-input{width:100%;border:1px solid var(--line);border-radius:13px;padding:13px 15px;background:#fff;outline:none}.field input:focus,.money-input:focus{border-color:var(--red2);box-shadow:0 0 0 4px #d93a4c18}.primary{border:0;background:linear-gradient(135deg,var(--red),var(--red2));color:#fff;font-weight:800;border-radius:13px;padding:13px 18px;box-shadow:0 8px 18px #a61b2b35}.primary.full{width:100%;margin-top:8px}.demo{font-size:12px;text-align:center;margin-top:16px;background:#f8f2e8;padding:10px;border-radius:10px}.error{color:var(--red);font-size:13px;font-weight:700;min-height:18px}
 .app{min-height:100vh}.topbar{height:78px;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 5vw;position:sticky;top:0;z-index:5}.compact .logo{width:42px;height:42px;font-size:22px;border-radius:13px}.compact h1{font-size:20px}.user{display:flex;align-items:center;gap:12px}.avatar{width:38px;height:38px;border-radius:50%;background:#edf5ef;color:var(--green);font-weight:900;display:grid;place-items:center}.ghost{border:1px solid var(--line);background:#fff;border-radius:11px;padding:9px 13px;color:var(--muted);font-weight:700}.content{max-width:1180px;margin:auto;padding:36px 24px 70px}.hero{background:linear-gradient(120deg,var(--green),#247157);border-radius:25px;padding:30px;color:white;display:flex;justify-content:space-between;align-items:center;box-shadow:var(--shadow);position:relative;overflow:hidden}.hero:after{content:"🎄";position:absolute;right:26%;bottom:-38px;font-size:150px;opacity:.09}.hero h2{font-family:Georgia,serif;font-size:34px;margin:5px 0}.hero p{margin:0;color:#dfeee7}.gold-btn{background:var(--gold);color:#32240a;border:0;border-radius:13px;padding:14px 18px;font-weight:900;white-space:nowrap;z-index:1}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:20px 0}.stat{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 8px 25px rgba(56,40,25,.05)}.stat span{color:var(--muted);font-size:13px}.stat strong{display:block;font-size:25px;margin-top:8px}.panel{background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 12px 35px rgba(64,43,22,.07);overflow:hidden}.panel-head{padding:21px 24px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:14px}.panel-head h3{margin:0;font-family:Georgia,serif;font-size:24px}.sorts{display:flex;gap:7px;flex-wrap:wrap}.chip{border:1px solid var(--line);background:#fff;border-radius:99px;padding:8px 12px;font-size:12px;font-weight:800;color:var(--muted)}.chip.active{background:#f8e9eb;color:var(--red);border-color:#efcbd0}.board{padding:6px 18px 18px}.row{display:grid;grid-template-columns:64px 1fr 130px 160px;align-items:center;padding:15px 7px;border-bottom:1px solid #f1e9dd}.row:last-child{border-bottom:0}.rank{font-family:Georgia,serif;font-size:22px;font-weight:900;text-align:center}.person{display:flex;align-items:center;gap:13px}.face{width:49px;height:49px;border-radius:15px;display:grid;place-items:center;font-size:25px;background:#f1ece4}.person strong{display:block}.person small{color:var(--muted)}.games{text-align:center;color:var(--muted);font-size:13px}.balance{text-align:right;font-size:21px;font-weight:900}.positive{color:#168255}.negative{color:var(--red)}
 .modal-wrap{position:fixed;inset:0;background:rgba(30,24,18,.62);backdrop-filter:blur(5px);z-index:10;display:grid;place-items:center;padding:20px}.modal{width:min(720px,100%);max-height:90vh;overflow:auto;background:#fff;border-radius:24px;box-shadow:0 30px 80px #0005}.modal-head{padding:22px 25px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between}.modal-head h3{margin:0;font-family:Georgia,serif;font-size:26px}.close{border:0;background:#f5efe7;width:34px;height:34px;border-radius:50%;font-size:18px}.modal-body{padding:24px}.steps{display:flex;gap:8px;margin-bottom:22px}.step{height:7px;flex:1;background:#eee7dd;border-radius:9px}.step.on{background:var(--red)}.players{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.player-check{border:1px solid var(--line);border-radius:14px;padding:13px;display:flex;align-items:center;gap:10px}.player-check.selected{border-color:#d98b96;background:#fff5f6}.modal-foot{padding:18px 24px;border-top:1px solid var(--line);display:flex;justify-content:space-between}.fee-box{background:#f8f2e8;border-radius:15px;padding:15px;margin-bottom:16px;display:flex;align-items:center;gap:15px}.fee-box label{font-weight:900;white-space:nowrap}.fee-box input{max-width:150px}.edit-row{display:grid;grid-template-columns:1fr 210px;align-items:center;padding:12px 0;border-bottom:1px solid #f1e9dd}.controls{display:flex;align-items:center;gap:7px}.round{width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:#fff;font-weight:900}.controls input{text-align:center;padding:9px;width:112px}.review{background:#f8f2e8;border-radius:15px;padding:16px}.review-line{display:flex;justify-content:space-between;padding:8px 0}.warning{color:var(--red);font-weight:800;font-size:13px;margin-top:15px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;z-index:1}.history-list{padding:6px 24px 24px}.history-item{padding:20px 0;border-bottom:1px solid var(--line)}.history-item:last-child{border-bottom:0}.history-meta{color:var(--muted);font-size:13px;line-height:1.6}.history-results{margin-top:12px}.history-result{display:flex;justify-content:space-between;gap:16px;padding:6px 0}.history-state{font-size:12px;font-weight:800}
+.avatar{border:0;font-size:23px}.avatar-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(64px,1fr));gap:10px}.avatar-option{min-height:64px;border:1px solid var(--line);border-radius:14px;background:#fff;font-size:30px}.avatar-option[aria-pressed="true"]{border-color:var(--red);background:#fff5f6}
+.main-columns{display:grid;grid-template-columns:minmax(0,2fr) minmax(300px,1fr);gap:18px;align-items:start}.chat-panel{display:flex;flex-direction:column}.chat-list{height:400px;overflow:auto;padding:16px 18px}.chat-message{display:flex;gap:10px;margin-bottom:16px;min-width:0}.chat-face{flex:0 0 34px;width:34px;height:34px;font-size:19px;border-radius:11px}.chat-body{min-width:0;flex:1}.chat-meta{display:flex;justify-content:space-between;gap:8px;align-items:baseline;font-size:12px;color:var(--muted)}.chat-meta strong{color:var(--ink);overflow-wrap:anywhere}.chat-time{white-space:nowrap}.chat-text{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.45;font-size:14px;margin-top:3px}.chat-form{border-top:1px solid var(--line);padding:14px;display:grid;gap:8px}.chat-form textarea{font:inherit;resize:vertical;min-height:52px;max-height:160px;width:100%;border:1px solid var(--line);border-radius:13px;padding:10px 12px}.chat-form button{justify-self:end}.chat-status{font-size:12px;color:var(--muted);min-height:16px}.chat-status.error{color:var(--red)}@media(max-width:900px){.main-columns{grid-template-columns:1fr}.chat-list{height:320px}}
 @media(max-width:720px){.hero{align-items:flex-start;gap:22px;flex-direction:column}.stats{grid-template-columns:1fr}.row{grid-template-columns:46px 1fr 100px}.games{display:none}.balance{font-size:17px}.panel-head{align-items:flex-start;flex-direction:column}.players{grid-template-columns:1fr}.edit-row{grid-template-columns:1fr;gap:9px}.topbar{padding:0 16px}.user span{display:none}}
 </style>
 </head>
 <body><div class="snow"></div>
-<section id="loginView" class="login"><div class="login-card"><div class="brand"><div class="logo">🎲</div><div><div class="eyebrow">Christmas edition</div><h1>Christmas Games Club</h1></div></div><p>La classifica privata dei giochi delle feste. Accedi per vedere i punteggi e registrare una nuova partita.</p><div class="field"><label>Nome utente</label><input id="username" value="admin" autocomplete="username"></div><div class="field"><label>Password</label><input id="password" type="password" value="password" autocomplete="current-password"></div><div id="error" class="error"></div><button class="primary full" onclick="doLogin()">Accedi alla classifica</button><div class="demo">Demo: <b>admin</b> / <b>password</b></div></div></section>
-<section id="app" class="app hidden"><header class="topbar"><div class="brand compact"><div class="logo">🎲</div><div><div class="eyebrow">Christmas edition</div><h1>Games Club</h1></div></div><div class="user"><div class="avatar">A</div><span><b>Admin</b><br><small style="color:#766f65">Super-user</small></span><button class="ghost" onclick="logout()">Esci</button></div></header><main class="content"><section class="hero"><div><div class="eyebrow" style="color:#f5d477">Classifica generale</div><h2>Chi sarà il campione di Natale?</h2><p>Aggiornata oggi alle 18:47 · 14 partite registrate</p></div><button class="gold-btn" onclick="openGame()">＋ Nuova partita</button></section><section class="stats"><div class="stat"><span>Montepremi virtuale</span><strong>€ 42,50</strong></div><div class="stat"><span>Partite giocate</span><strong>14</strong></div><div class="stat"><span>Giocatori attivi</span><strong>6</strong></div></section><section class="panel"><div class="panel-head"><h3>🏆 Classifica</h3><div class="sorts"><button class="chip active" onclick="sortBoard('desc',this)">Più vincitori</button><button class="chip" onclick="sortBoard('asc',this)">Più perdenti</button><button class="chip" onclick="sortBoard('name',this)">Nome A–Z</button></div></div><div id="board" class="board"></div></section></main></section>
-<div id="modal" class="modal-wrap hidden"><div class="modal"><div class="modal-head"><div><div class="eyebrow">Nuova partita</div><h3 id="modalTitle">Chi ha partecipato?</h3></div><button class="close" onclick="closeGame()">×</button></div><div class="modal-body"><div class="steps"><div id="s1" class="step on"></div><div id="s2" class="step"></div><div id="s3" class="step"></div></div><div id="stage"></div></div><div class="modal-foot"><button id="backBtn" class="ghost" onclick="backStep()">Annulla</button><button id="nextBtn" class="primary" onclick="nextStep()">Avanti</button></div></div></div>
+<section id="loginView" class="login"><div class="login-card"><div class="brand"><div class="logo">🎲</div><div><div class="eyebrow">Christmas edition</div><h1>Christmas Games Club</h1></div></div><p>Accedi per vedere la classifica e registrare le partite.</p><form onsubmit="doLogin(); return false"><div class="field"><label for="username">Nome utente</label><input id="username" autocomplete="username" required></div><div class="field"><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required></div><div id="error" class="error" role="alert"></div><button id="loginBtn" class="primary full" type="submit">Accedi alla classifica</button></form></div></section>
+<section id="app" class="app hidden"><header class="topbar"><div class="brand compact"><div class="logo">🎲</div><div><div class="eyebrow">Christmas edition</div><h1>Games Club</h1></div></div><div class="user"><button id="userAvatar" class="avatar" type="button" aria-label="Cambia la tua icona" title="Cambia la tua icona" onclick="openAvatar()"></button><span><b id="userName"></b></span><button class="ghost" onclick="logout()">Esci</button></div></header><main class="content"><div id="dashboard"><section class="hero"><div><div class="eyebrow" style="color:#f5d477">Classifica generale</div><h2>Chi sarà il campione di Natale?</h2><p>Saldi dal Foglio Google</p></div><div class="hero-actions"><button class="ghost" onclick="openHistory()">📋 Storico partite</button><button class="gold-btn" onclick="openGame()">＋ Nuova partita</button></div></section><section class="stats"><div class="stat"><span>Paterdollari dei giocatori attivi</span><strong id="totalBalance"></strong></div><div class="stat"><span>Partite confermate</span><strong id="totalGames"></strong></div><div class="stat"><span>Giocatori attivi</span><strong id="totalPlayers"></strong></div></section><div class="main-columns"><section class="panel"><div class="panel-head"><h3>🏆 Classifica</h3><div class="sorts"><button class="chip active" onclick="sortBoard('desc',this)">Più vincitori</button><button class="chip" onclick="sortBoard('asc',this)">Più perdenti</button><button class="chip" onclick="sortBoard('name',this)">Nome A–Z</button></div></div><div id="board" class="board"></div></section><section class="panel chat-panel" aria-labelledby="chatTitle"><div class="panel-head"><h3 id="chatTitle">💬 Chat di gruppo</h3></div><div id="chatMessages" class="chat-list"></div><form class="chat-form" onsubmit="sendChat(); return false"><label for="chatInput">Scrivi un messaggio</label><textarea id="chatInput" maxlength="1000" rows="2" placeholder="Scrivi qui..."></textarea><div id="chatStatus" class="chat-status" role="status"></div><button id="chatSendBtn" class="primary" type="submit">Invia</button></form></section></div></div><section id="historyView" class="panel hidden"><div class="panel-head"><h3>📋 Storico partite</h3><button class="ghost" onclick="closeHistory()">← Torna alla classifica</button></div><div id="historyList" class="history-list" aria-live="polite"></div></section></main></section>
+<div id="modal" class="modal-wrap hidden"><div class="modal"><div class="modal-head"><div><div class="eyebrow">Nuova partita</div><h3 id="modalTitle">Chi ha partecipato?</h3></div><button id="closeBtn" class="close" onclick="closeGame()">×</button></div><div class="modal-body"><div class="steps"><div id="s1" class="step on"></div><div id="s2" class="step"></div><div id="s3" class="step"></div></div><div id="stage"></div><div id="gameError" class="warning" role="alert"></div></div><div class="modal-foot"><button id="backBtn" class="ghost" onclick="backStep()">Annulla</button><button id="nextBtn" class="primary" onclick="nextStep()">Avanti</button></div></div></div>
+<div id="avatarModal" class="modal-wrap hidden"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="avatarTitle"><div class="modal-head"><h3 id="avatarTitle">Scegli la tua icona</h3><button id="avatarClose" class="close" type="button" aria-label="Chiudi" onclick="closeAvatar()">×</button></div><div class="modal-body"><p>Seleziona un'icona per il tuo profilo.</p><div id="avatarOptions" class="avatar-options"></div><div id="avatarError" class="warning" role="alert"></div></div></div></div>
 <script>
-const people=[{name:'Sara',face:'👩🏻',balance:12.60,games:10},{name:'Andrea',face:'🧔🏻',balance:8.25,games:12},{name:'Riccardo',face:'👨🏻',balance:4.15,games:14},{name:'Roberto',face:'👨🏼‍🦲',balance:-1.90,games:9},{name:'Vittorio',face:'👨🏽',balance:-8.10,games:7},{name:'Simona',face:'👩🏼',balance:-15.00,games:11}];let order='desc',step=1,selected=[],fee=2,vals={};
-function doLogin(){if(username.value==='admin'&&password.value==='password'){loginView.classList.add('hidden');app.classList.remove('hidden');renderBoard()}else error.textContent='Credenziali non valide. Riprova.'}
-function logout(){app.classList.add('hidden');loginView.classList.remove('hidden')}
-function renderBoard(){let a=[...people];if(order==='name')a.sort((x,y)=>x.name.localeCompare(y.name));else a.sort((x,y)=>order==='desc'?y.balance-x.balance:x.balance-y.balance);board.innerHTML=a.map((p,i)=>`<div class="row"><div class="rank">${i===0?'🥇':i===1?'🥈':i===2?'🥉':i+1}</div><div class="person"><div class="face">${p.face}</div><div><strong>${p.name}</strong><small>${p.games} partite</small></div></div><div class="games">${p.games} giocate</div><div class="balance ${p.balance>=0?'positive':'negative'}">${p.balance>=0?'+':''}${p.balance.toFixed(2).replace('.',',')} €</div></div>`).join('')}
+const API_URL='https://script.google.com/macros/s/AKfycbxKsJkhsgaMbvKVgic3iJQhRBVbOxhDyD0O5pnjKKaufnTUlxoFZjf6DcbD8PLVDZf4/exec';
+const PENDING_KEY='paterdollari.partitaInSospeso',CHAT_PENDING_KEY='paterdollari.messaggioInSospeso';
+let people=[],avatars=[],order='desc',step=1,selected=[],fee=200,vals={},sessionUser='',sessionPassword='',saving=false,avatarSaving=false,pending=null,historyRequest=0;
+let chatTimer=null,chatReadVersion=0,chatReadController=null,chatSending=false,chatPending=null,chatHasLoaded=false,chatSignature='',chatPollNotice='',chatSendNotice='';
+function formatAmount(value){const n=Math.abs(value);return (value<0?'-':'')+Math.floor(n/100)+','+String(n%100).padStart(2,'0')}
+function parseAmount(value){
+  if(typeof value!=='string'||value.trim()==='')return null;
+  const number=Number(value),cents=Math.round(number*100);
+  return Number.isFinite(number)&&Number.isSafeInteger(cents)&&Math.abs(number*100-cents)<1e-7&&cents%5===0?cents:null;
+}
+async function requestApi(body,signal){
+  const response=await fetch(API_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8'},body:JSON.stringify(body),signal});
+  if(!response.ok)throw new Error('Risposta HTTP '+response.status);
+  return response.json();
+}
+function applyBoard(data){
+  if(!data||!Array.isArray(data.giocatori)||!Number.isSafeInteger(data.partiteConfermate)||
+    !data.giocatori.every(p=>p&&typeof p.id==='string'&&typeof p.nome==='string'&&typeof p.avatar==='string'&&Number.isSafeInteger(p.saldoCentesimi)&&Number.isSafeInteger(p.partite))){
+    throw new Error('Classifica non valida: verifica la versione pubblicata di Apps Script.');
+  }
+  const somma=data.giocatori.reduce((s,p)=>s+p.saldoCentesimi,0);
+  if(!Number.isSafeInteger(somma))throw new Error('Totale saldi fuori limite.');
+  const me=data.giocatori.find(p=>p.nome===data.username);
+  if(!me)throw new Error('Utente corrente assente dalla classifica.');
+  people=data.giocatori.map(p=>({id:p.id,name:p.nome,avatar:p.avatar,balance:p.saldoCentesimi,games:p.partite}));
+  userAvatar.textContent=me.avatar;
+  totalBalance.textContent=formatAmount(somma)+' ₽';
+  totalGames.textContent=data.partiteConfermate;
+  totalPlayers.textContent=people.length;
+  renderBoard();
+}
+async function doLogin(){
+  if(loginBtn.disabled)return;
+  error.textContent='';
+  loginBtn.disabled=true;
+  loginBtn.textContent='Accesso in corso...';
+  try{
+    const enteredPassword=password.value;
+    const result=await requestApi({action:'login',username:username.value,password:enteredPassword});
+    if(result.success===false&&typeof result.error==='string'){
+      error.textContent=result.error;
+      return;
+    }
+    if(result.success!==true||!result.data||typeof result.data.username!=='string'){
+      throw new Error('Risposta del servizio non valida.');
+    }
+    if(!Array.isArray(result.data.avatarOptions)||!result.data.avatarOptions.length||
+      !result.data.avatarOptions.every(a=>a&&typeof a.emoji==='string'&&typeof a.nome==='string')){
+      throw new Error('Elenco icone non valido.');
+    }
+    applyBoard(result.data);
+    avatars=result.data.avatarOptions;
+    sessionUser=result.data.username;
+    sessionPassword=enteredPassword;
+    userName.textContent=result.data.username;
+    password.value='';
+    loginView.classList.add('hidden');
+    app.classList.remove('hidden');
+    renderBoard();
+    startChat();
+  }catch(err){
+    console.error('Errore di accesso:',err);
+    error.textContent='Accesso non disponibile. Controlla la connessione e la versione pubblicata dello script.';
+  }finally{
+    loginBtn.disabled=false;
+    loginBtn.textContent='Accedi alla classifica';
+  }
+}
+function logout(){if(saving||avatarSaving||chatSending)return;stopChat();closeGame();closeHistory(false);closeAvatar();sessionUser='';sessionPassword='';people=[];avatars=[];chatPending=null;chatHasLoaded=false;chatSignature='';chatPollNotice='';chatSendNotice='';chatMessages.innerHTML='';chatInput.value='';chatStatus.textContent='';userAvatar.textContent='';board.innerHTML='';totalBalance.textContent='';totalGames.textContent='';totalPlayers.textContent='';password.value='';error.textContent='';app.classList.add('hidden');loginView.classList.remove('hidden')}
+function escapeHtml(text){return text.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function renderBoard(){let a=[...people];if(order==='name')a.sort((x,y)=>x.name.localeCompare(y.name));else a.sort((x,y)=>order==='desc'?y.balance-x.balance:x.balance-y.balance);board.innerHTML=a.map((p,i)=>`<div class="row"><div class="rank">${i===0?'🥇':i===1?'🥈':i===2?'🥉':i+1}</div><div class="person"><div class="face">${escapeHtml(p.avatar)}</div><div><strong>${escapeHtml(p.name)}</strong><small>${p.games} partite</small></div></div><div class="games">${p.games} giocate</div><div class="balance ${p.balance>=0?'positive':'negative'}">${p.balance>=0?'+':''}${formatAmount(p.balance)} ₽</div></div>`).join('')}
 function sortBoard(o,b){order=o;document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');renderBoard()}
-function openGame(){step=1;selected=[];fee=2;vals={};modal.classList.remove('hidden');renderStage()}
-function closeGame(){modal.classList.add('hidden')}
-function renderStage(){s1.classList.toggle('on',step>=1);s2.classList.toggle('on',step>=2);s3.classList.toggle('on',step>=3);backBtn.textContent=step===1?'Annulla':'Indietro';nextBtn.textContent=step===3?'Conferma partita':'Avanti';if(step===1){modalTitle.textContent='Chi ha partecipato?';stage.innerHTML=`<p style="color:#766f65">Seleziona tutti i giocatori presenti a questa partita.</p><div class="players">${people.map((p,i)=>`<label class="player-check ${selected.includes(i)?'selected':''}"><input type="checkbox" ${selected.includes(i)?'checked':''} onchange="togglePlayer(${i})"><div class="face" style="width:38px;height:38px">${p.face}</div><b>${p.name}</b></label>`).join('')}</div>`}else if(step===2){modalTitle.textContent='Inserisci i risultati';selected.forEach(i=>{if(vals[i]===undefined)vals[i]=-fee});stage.innerHTML=`<div class="fee-box"><label>Quota fissa per tutti</label><input class="money-input" type="number" step="0.05" min="0" value="${fee.toFixed(2)}" onchange="changeFee(this.value)"><b>€</b></div>${selected.map(i=>`<div class="edit-row"><div class="person"><div class="face">${people[i].face}</div><b>${people[i].name}</b></div><div class="controls"><button class="round" onclick="adjust(${i},-.05)">−</button><input class="money-input" type="number" step="0.05" value="${vals[i].toFixed(2)}" onchange="setVal(${i},this.value)"><button class="round" onclick="adjust(${i},.05)">＋</button></div></div>`).join('')}<div style="font-size:12px;color:#766f65;margin-top:12px">Ogni partecipante parte da −${fee.toFixed(2)} €. Usa le frecce o modifica direttamente il valore.</div>`}else{modalTitle.textContent='Conferma la partita';stage.innerHTML=`<p>Controlla i risultati. Dopo la conferma la partita non sarà modificabile.</p><div class="review">${selected.map(i=>`<div class="review-line"><span>${people[i].face} <b>${people[i].name}</b></span><b class="${vals[i]>=0?'positive':'negative'}">${vals[i]>=0?'+':''}${vals[i].toFixed(2)} €</b></div>`).join('')}<hr style="border:0;border-top:1px solid #ded5c8"><div class="review-line"><b>Totale movimenti</b><b>${selected.reduce((s,i)=>s+vals[i],0).toFixed(2)} €</b></div></div><div class="warning">⚠ Demo grafica: la conferma aggiorna temporaneamente la classifica, ma al refresh i dati vengono persi.</div>`}}
-function togglePlayer(i){selected.includes(i)?selected=selected.filter(x=>x!==i):selected.push(i);renderStage()}
-function nextStep(){if(step===1&&selected.length<2){alert('Seleziona almeno 2 partecipanti.');return}if(step<3){step++;renderStage()}else{selected.forEach(i=>people[i].balance+=vals[i]);closeGame();renderBoard();alert('Partita inserita nella demo! Le modifiche spariranno ricaricando la pagina.')}}
-function backStep(){if(step===1)closeGame();else{step--;renderStage()}}
-function changeFee(v){let old=fee;fee=Math.max(0,Number(v)||0);selected.forEach(i=>vals[i]=+(vals[i]+old-fee).toFixed(2));renderStage()}
-function adjust(i,d){vals[i]=+(vals[i]+d).toFixed(2);renderStage()}
-function setVal(i,v){vals[i]=+(Number(v)||0).toFixed(2);renderStage()}
+function showChatStatus(){chatStatus.textContent=[chatPollNotice,chatSendNotice].filter(Boolean).join(' ');chatStatus.classList.toggle('error',Boolean(chatPollNotice||chatSendNotice))}
+function stopChat(){
+  clearTimeout(chatTimer);chatTimer=null;chatReadVersion++;
+  if(chatReadController){chatReadController.abort();chatReadController=null}
+}
+function chatVisible(){return Boolean(sessionUser)&&!document.hidden&&historyView.classList.contains('hidden')}
+function scheduleChat(){clearTimeout(chatTimer);if(chatVisible()&&!chatSending)chatTimer=setTimeout(refreshChat,20000)}
+async function chatRequest(body,controller){
+  const timeout=setTimeout(()=>controller.abort(),25000);
+  try{return await requestApi(body,controller.signal)}finally{clearTimeout(timeout)}
+}
+function restoreChatPending(){
+  try{
+    const stored=sessionStorage.getItem(CHAT_PENDING_KEY);
+    chatPending=stored?JSON.parse(stored):null;
+    if(chatPending&&(!chatPending.username||typeof chatPending.username!=='string'||
+      !/^[0-9a-f]{32}$/.test(chatPending.requestId)||typeof chatPending.testo!=='string'||
+      !chatPending.testo.trim()||chatPending.testo.length>1000))throw new Error('Messaggio in sospeso non valido.');
+    const other=chatPending&&chatPending.username.trim().toLowerCase()!==sessionUser.trim().toLowerCase();
+    chatInput.disabled=Boolean(other);chatInput.readOnly=Boolean(chatPending&&!other);
+    chatSendBtn.disabled=Boolean(other)||chatSending;
+    chatSendBtn.textContent=chatPending&&!other?'Riprova invio':'Invia';
+    if(other)chatSendNotice='Un messaggio in sospeso appartiene a un altro utente: accedi con quell’utente per riprovare.';
+    else if(chatPending){chatInput.value=chatPending.testo;if(!chatSendNotice)chatSendNotice='Invio non confermato: riprova questo messaggio prima di scriverne un altro.'}
+    showChatStatus();
+  }catch(err){
+    console.error('Errore di lettura del messaggio in sospeso:',err);
+    chatInput.disabled=true;chatSendBtn.disabled=true;
+    chatSendNotice='Impossibile leggere la memoria della scheda: invio disabilitato per evitare duplicati.';
+    showChatStatus();
+  }
+}
+function startChat(){
+  stopChat();restoreChatPending();
+  if(!chatHasLoaded)chatMessages.textContent='Caricamento della chat...';
+  if(chatVisible()&&!chatSending)refreshChat();
+}
+function renderChat(data,forceBottom=false){
+  if(!data||!Array.isArray(data.messaggi)||!data.messaggi.every(m=>m&&
+    typeof m.id==='string'&&typeof m.idUtente==='string'&&typeof m.dataOra==='string'&&
+    Number.isFinite(Date.parse(m.dataOra))&&(typeof m.nome==='string'||m.nome===null)&&
+    typeof m.avatar==='string'&&typeof m.testo==='string'))throw new Error('Risposta della chat non valida.');
+  const signature=JSON.stringify(data.messaggi);
+  if(signature===chatSignature&&chatHasLoaded)return;
+  const oldTop=chatMessages.scrollTop;
+  const nearBottom=chatMessages.scrollHeight-chatMessages.clientHeight-oldTop<40;
+  const first=!chatHasLoaded;
+  chatMessages.innerHTML=data.messaggi.length?data.messaggi.map(m=>{
+    const name=m.nome===null?'Utente non disponibile (ID '+m.idUtente+')':m.nome;
+    const date=new Date(m.dataOra).toLocaleString('it-IT',{dateStyle:'short',timeStyle:'short'});
+    return `<article class="chat-message"><div class="face chat-face">${escapeHtml(m.avatar)}</div><div class="chat-body"><div class="chat-meta"><strong>${escapeHtml(name)}</strong><time class="chat-time" datetime="${escapeHtml(m.dataOra)}">${escapeHtml(date)}</time></div><div class="chat-text">${escapeHtml(m.testo)}</div></div></article>`;
+  }).join(''):'<span class="history-meta">Ancora nessun messaggio. Scrivi il primo!</span>';
+  chatSignature=signature;chatHasLoaded=true;
+  chatMessages.scrollTop=first||nearBottom||forceBottom?chatMessages.scrollHeight:oldTop;
+}
+async function refreshChat(){
+  if(!chatVisible()||chatSending||chatReadController)return;
+  const version=++chatReadVersion,controller=new AbortController();
+  chatReadController=controller;
+  try{
+    const result=await chatRequest({action:'chatRead',username:sessionUser,password:sessionPassword},controller);
+    if(version!==chatReadVersion)return;
+    if(result.success!==true)throw new Error(typeof result.error==='string'?result.error:'Risposta non valida.');
+    renderChat(result.data);
+    chatPollNotice='';showChatStatus();
+  }catch(err){
+    if(version!==chatReadVersion)return;
+    console.error('Errore durante il caricamento della chat:',err);
+    chatPollNotice='Impossibile aggiornare la chat: '+(err.name==='AbortError'?'tempo di attesa scaduto':err.message)+'. Riproverò automaticamente.';showChatStatus();
+    if(!chatHasLoaded)chatMessages.textContent='Chat non disponibile.';
+  }finally{
+    if(chatReadController===controller)chatReadController=null;
+    if(version===chatReadVersion)scheduleChat();
+  }
+}
+async function sendChat(){
+  if(chatSending||chatInput.disabled)return;
+  if(!chatPending){
+    const testo=chatInput.value;
+    if(!testo.trim()||testo.length>1000){chatSendNotice='Scrivi un messaggio da 1 a 1000 caratteri.';showChatStatus();return}
+    try{
+      const bytes=new Uint8Array(16);crypto.getRandomValues(bytes);
+      const message={username:sessionUser,requestId:Array.from(bytes,b=>b.toString(16).padStart(2,'0')).join(''),testo};
+      sessionStorage.setItem(CHAT_PENDING_KEY,JSON.stringify(message));chatPending=message;
+    }catch(err){
+      console.error('Errore di preparazione del messaggio:',err);
+      chatSendNotice='Impossibile preparare un invio sicuro in questa scheda.';showChatStatus();return;
+    }
+  }
+  stopChat();chatSending=true;chatInput.readOnly=true;chatSendBtn.disabled=true;chatSendBtn.textContent='Invio...';chatSendNotice='';showChatStatus();
+  try{
+    const result=await chatRequest({action:'chatSend',...chatPending,password:sessionPassword},new AbortController());
+    if(result.success!==true)throw new Error(typeof result.error==='string'?result.error:'Risposta non valida.');
+    renderChat(result.data,true);
+    sessionStorage.removeItem(CHAT_PENDING_KEY);chatPending=null;chatInput.value='';
+    chatPollNotice='';chatSendNotice='';showChatStatus();
+  }catch(err){
+    console.error('Errore durante l’invio del messaggio:',err);
+    chatSendNotice='Invio non confermato'+(err.name==='AbortError'?'':': '+err.message)+'. Il messaggio potrebbe essere già stato salvato: riprova lo stesso messaggio.';showChatStatus();
+  }finally{
+    chatSending=false;restoreChatPending();scheduleChat();
+  }
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stopChat();else if(chatVisible()&&!chatSending)refreshChat()});
+function openAvatar(){
+  if(saving||avatarSaving)return;
+  avatarError.textContent='';
+  avatarOptions.innerHTML=avatars.map((opzione,i)=>`<button class="avatar-option" type="button" aria-label="${escapeHtml(opzione.nome)}" title="${escapeHtml(opzione.nome)}" aria-pressed="${opzione.emoji===userAvatar.textContent}" onclick="chooseAvatar(${i})">${escapeHtml(opzione.emoji)}</button>`).join('');
+  avatarModal.classList.remove('hidden');
+}
+function closeAvatar(){if(!avatarSaving){avatarModal.classList.add('hidden');avatarOptions.innerHTML='';avatarError.textContent=''}}
+async function chooseAvatar(index){
+  if(avatarSaving||!avatars[index])return;
+  avatarSaving=true;avatarClose.disabled=true;
+  avatarOptions.querySelectorAll('button').forEach(button=>button.disabled=true);
+  avatarError.textContent='Salvataggio...';
+  try{
+    const result=await requestApi({action:'updateAvatar',username:sessionUser,password:sessionPassword,avatar:avatars[index].emoji});
+    if(result.success!==true){
+      avatarError.textContent=typeof result.error==='string'?result.error:'Risposta del servizio non valida.';
+      return;
+    }
+    if(!result.data||result.data.username!==sessionUser)throw new Error('Risposta profilo non valida.');
+    applyBoard(result.data);
+    avatarSaving=false;closeAvatar();
+  }catch(err){
+    console.error('Errore durante il salvataggio dell’icona:',err);
+    avatarError.textContent='Salvataggio non confermato. Esci e accedi di nuovo per verificare la tua icona.';
+  }finally{
+    avatarSaving=false;avatarClose.disabled=false;
+    avatarOptions.querySelectorAll('button').forEach(button=>button.disabled=false);
+  }
+}
+function closeHistory(refresh=true){historyRequest++;historyList.innerHTML='';historyView.classList.add('hidden');dashboard.classList.remove('hidden');if(refresh&&sessionUser)startChat()}
+async function openHistory(){
+  stopChat();
+  const request=++historyRequest;
+  dashboard.classList.add('hidden');historyView.classList.remove('hidden');
+  historyList.textContent='Caricamento dello storico...';
+  try{
+    const response=await requestApi({action:'history',username:sessionUser,password:sessionPassword});
+    if(request!==historyRequest)return;
+    if(response.success===false&&typeof response.error==='string'){
+      historyList.textContent=response.error;
+      return;
+    }
+    if(response.success!==true||!response.data||!Array.isArray(response.data.partite))throw new Error('Risposta storico non valida.');
+    const partite=response.data.partite;
+    if(!partite.every(p=>p&&Number.isSafeInteger(p.id)&&typeof p.dataOra==='string'&&
+      Number.isFinite(Date.parse(p.dataOra))&&typeof p.inseritaDa==='string'&&typeof p.stato==='string'&&
+      Number.isSafeInteger(p.quotaCentesimi)&&Array.isArray(p.risultati)&&p.risultati.every(r=>r&&
+      typeof r.idGiocatore==='string'&&(typeof r.nome==='string'||r.nome===null)&&Number.isSafeInteger(r.importoCentesimi)))){
+      throw new Error('Dati dello storico non validi.');
+    }
+    if(!partite.length){historyList.textContent='Non ci sono ancora partite registrate.';return}
+    historyList.innerHTML=partite.map(p=>{
+      const data=new Date(p.dataOra).toLocaleString('it-IT',{dateStyle:'short',timeStyle:'short'});
+      const stato=p.stato==='CONFERMATA'?'positive':p.stato==='ANNULLATA'?'negative':'';
+      const righe=p.risultati.map(r=>`<div class="history-result"><span>${escapeHtml(r.nome===null?'Giocatore non disponibile (ID '+r.idGiocatore+')':r.nome)}</span><b class="${r.importoCentesimi>=0?'positive':'negative'}">${r.importoCentesimi>=0?'+':''}${formatAmount(r.importoCentesimi)} ₽</b></div>`).join('');
+      return `<article class="history-item"><div class="history-result"><strong>Partita #${p.id}</strong><span class="history-state ${stato}">${escapeHtml(p.stato)}</span></div><div class="history-meta">${escapeHtml(data)} · Inserita da ${escapeHtml(p.inseritaDa)} · Quota ${formatAmount(p.quotaCentesimi)} ₽</div><div class="history-results">${righe||'<span class="history-meta">Nessun risultato registrato.</span>'}</div></article>`;
+    }).join('');
+  }catch(err){
+    if(request!==historyRequest)return;
+    console.error('Errore durante il caricamento dello storico:',err);
+    historyList.textContent='Impossibile caricare lo storico. Controlla la connessione e la versione pubblicata dello script.';
+  }
+}
+function readPending(){const data=sessionStorage.getItem(PENDING_KEY);return data?JSON.parse(data):null}
+function openGame(){
+  try{pending=readPending()}catch(err){console.error('Errore di lettura della partita in sospeso:',err);alert('Impossibile accedere alla memoria della scheda. Non è possibile registrare la partita.');return}
+  if(pending&&pending.username.trim().toLowerCase()!==sessionUser.trim().toLowerCase()){alert('C’è una partita in sospeso per un altro utente. Accedi con quell’utente per riprovare.');return}
+  step=pending?3:1;selected=[];fee=200;vals={};gameError.textContent='';
+  modal.classList.remove('hidden');renderStage();
+}
+function closeGame(){if(!saving)modal.classList.add('hidden')}
+function renderStage(){
+  s1.classList.toggle('on',step>=1);s2.classList.toggle('on',step>=2);s3.classList.toggle('on',step>=3);
+  backBtn.textContent=step===1||pending?'Chiudi':'Indietro';
+  nextBtn.textContent=step===3?(pending?'Riprova salvataggio':'Conferma partita'):'Avanti';
+  if(step===1){
+    modalTitle.textContent='Chi ha partecipato?';
+    stage.innerHTML=`<p style="color:#766f65">Seleziona almeno due giocatori.</p><div class="players">${people.map((p,i)=>`<label class="player-check ${selected.includes(i)?'selected':''}"><input type="checkbox" ${selected.includes(i)?'checked':''} onchange="togglePlayer(${i})"><div class="face" style="width:38px;height:38px">${escapeHtml(p.avatar)}</div><b>${escapeHtml(p.name)}</b></label>`).join('')}</div>`;
+  }else if(step===2){
+    modalTitle.textContent='Inserisci i risultati';
+    selected.forEach(i=>{if(vals[i]===undefined)vals[i]=-fee});
+    stage.innerHTML=`<div class="fee-box"><label>Quota fissa per tutti</label><input class="money-input" type="number" step="0.05" min="0" value="${(fee/100).toFixed(2)}" onchange="changeFee(this.value)"><b>₽</b></div>${selected.map(i=>`<div class="edit-row"><div class="person"><div class="face">${escapeHtml(people[i].avatar)}</div><b>${escapeHtml(people[i].name)}</b></div><div class="controls"><button class="round" onclick="adjust(${i},-5)">−</button><input class="money-input" type="number" step="0.05" value="${(vals[i]/100).toFixed(2)}" onchange="setVal(${i},this.value)"><button class="round" onclick="adjust(${i},5)">＋</button></div></div>`).join('')}<div style="font-size:12px;color:#766f65;margin-top:12px">Ogni partecipante parte da −${formatAmount(fee)} ₽. Modifica i risultati a scatti di 0,05 ₽.</div>`;
+  }else{
+    modalTitle.textContent=pending?'Partita in sospeso':'Conferma la partita';
+    const results=pending?pending.risultati:selected.map(i=>({playerId:people[i].id,amountCents:vals[i]}));
+    const sum=results.reduce((s,r)=>s+r.amountCents,0);
+    stage.innerHTML=`<p>${pending?'Il precedente salvataggio non è stato confermato. Riprova senza creare una nuova partita.':'Controlla i risultati prima di confermare.'}</p><div class="review">${results.map(r=>{const p=people.find(player=>player.id===r.playerId);return `<div class="review-line"><span>${p?escapeHtml(p.avatar):'👤'} <b>${escapeHtml(p?p.name:'ID '+r.playerId)}</b></span><b class="${r.amountCents>=0?'positive':'negative'}">${r.amountCents>=0?'+':''}${formatAmount(r.amountCents)} ₽</b></div>`}).join('')}<hr style="border:0;border-top:1px solid #ded5c8"><div class="review-line"><b>Totale movimenti</b><b>${formatAmount(sum)} ₽</b></div></div>`;
+  }
+}
+function togglePlayer(i){selected.includes(i)?selected=selected.filter(x=>x!==i):selected.push(i);gameError.textContent='';renderStage()}
+function nextStep(){
+  gameError.textContent='';
+  if(step===1&&selected.length<2){gameError.textContent='Seleziona almeno 2 partecipanti.';return}
+  if(step===2&&!Number.isSafeInteger(selected.reduce((sum,i)=>sum+vals[i],0))){gameError.textContent='Il totale dei risultati è fuori limite.';return}
+  if(step<3){step++;renderStage();return}
+  saveGame();
+}
+function backStep(){if(saving)return;if(step===1||pending)closeGame();else{step--;gameError.textContent='';renderStage()}}
+function changeFee(v){
+  const value=parseAmount(v);
+  if(value===null||value<0||selected.some(i=>!Number.isSafeInteger(vals[i]+fee-value))){gameError.textContent='Inserisci una quota non negativa a scatti di 0,05 ₽.';renderStage();return}
+  selected.forEach(i=>vals[i]+=fee-value);fee=value;gameError.textContent='';renderStage();
+}
+function adjust(i,d){if(!Number.isSafeInteger(vals[i]+d)){gameError.textContent='Importo fuori limite.';return}vals[i]+=d;gameError.textContent='';renderStage()}
+function setVal(i,v){const value=parseAmount(v);if(value===null){gameError.textContent='Inserisci un importo valido a scatti di 0,05 ₽.';renderStage();return}vals[i]=value;gameError.textContent='';renderStage()}
+async function saveGame(){
+  if(saving)return;
+  try{
+    if(!pending){
+      const bytes=new Uint8Array(16);crypto.getRandomValues(bytes);
+      pending={username:sessionUser,requestId:Array.from(bytes,b=>b.toString(16).padStart(2,'0')).join(''),quotaCentesimi:fee,risultati:selected.map(i=>({playerId:people[i].id,amountCents:vals[i]}))};
+      sessionStorage.setItem(PENDING_KEY,JSON.stringify(pending));
+    }
+  }catch(err){
+    pending=null;console.error('Errore di preparazione della partita:',err);
+    gameError.textContent='Impossibile preparare un salvataggio sicuro in questa scheda.';return;
+  }
+  saving=true;nextBtn.disabled=true;backBtn.disabled=true;closeBtn.disabled=true;nextBtn.textContent='Salvataggio...';
+  try{
+    const result=await requestApi({action:'createGame',...pending,password:sessionPassword});
+    if(result.success!==true){
+      if(result.data&&result.data.safeToDiscard===true){sessionStorage.removeItem(PENDING_KEY);pending=null}
+      gameError.textContent=(typeof result.error==='string'?result.error:'Risposta non valida.')+(pending?' Il salvataggio potrebbe essere avvenuto: riprova questa stessa partita.':'');
+      return;
+    }
+    applyBoard(result.data);
+    sessionStorage.removeItem(PENDING_KEY);pending=null;
+    saving=false;closeGame();alert('Partita registrata!');
+  }catch(err){
+    console.error('Errore di salvataggio:',err);
+    gameError.textContent='Salvataggio non confermato: la partita potrebbe essere stata registrata. Riapri Nuova partita e riprova la stessa richiesta.';
+  }finally{
+    saving=false;nextBtn.disabled=false;backBtn.disabled=false;closeBtn.disabled=false;
+    if(!modal.classList.contains('hidden'))renderStage();
+  }
+}
 </script></body></html>
